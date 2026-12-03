@@ -317,3 +317,9 @@ Restart Nginx to have the configuration take affect. You can test that Nginx and
 uWSGI are working together by connecting to the hosted Swagger API documentation:
 
 http://servername/api  
+
+## License
+
+Copyright (c) 2019-2026 The Jackson Laboratory.
+
+The JABS recording control server is released under the [MIT License](LICENSE).
